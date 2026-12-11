@@ -1,0 +1,13 @@
+{
+  "name": "appointment-system",
+  "version": "1.0.0",
+  "description": "Appointment Registration & Notification System (KeshavSoft assessment)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings --experimental-loader=./src/json-loader.mjs server.js",
+    "test": "node --no-warnings --experimental-loader=./src/json-loader.mjs test.js"
+  },
+  "dependencies": { "@keshavsoft/kschema": "^1.18.1" },
+  "license": "MIT"
+}
