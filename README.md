@@ -72,4 +72,7 @@ Browser (Display) ◄──SSE───  server.js  (broadcast "called" / "chang
 ## Screenshots
 `screenshots/02.jpeg`
 `screenshots/01.jpeg`
-screenshots/03.jpeg
+`screenshots/03.jpeg`
+
+<!-- ![App Diagram](./images/diagram.png) -->
+![App Diagram](./screenshots/01.jpeg)
