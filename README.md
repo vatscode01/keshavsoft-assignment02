@@ -70,9 +70,7 @@ Browser (Display) ◄──SSE───  server.js  (broadcast "called" / "chang
 * Its update/delete match on a column literally named `pk`, so the primary-key column is named `pk`.
 
 ## Screenshots
-`screenshots/02.jpeg`
-`screenshots/01.jpeg`
-`screenshots/03.jpeg`
 
-<!-- ![App Diagram](./images/diagram.png) -->
+![App Diagram](./screenshots/02.jpeg)
 ![App Diagram](./screenshots/01.jpeg)
+![App Diagram](./screenshots/03.jpeg)
